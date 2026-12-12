@@ -2,7 +2,7 @@
 
 ## Current state
 
-**PRIVATE REPOSITORY — PRELIMINARY PUBLIC-REVIEW PACKAGE — NOT YET APPROVED FOR PUBLIC VISIBILITY**
+**PRELIMINARY PUBLIC-REVIEW PACKAGE — NOT PEER-REVIEWED**
 
 Repository: `NECCORE/NEC-Research`  
 Default branch: `main`  
@@ -33,8 +33,9 @@ The PDF supplied in this conversation on 12 December 2026 was inspected at the f
 - Author metadata present: `ISAMUXAMEDOV ILYOSJON IRKINOVICH`.
 - Not tagged.
 - Text extraction reaches the final review-status section and references.
-- The PDF is not currently committed to the Git repository.
-- Full visual inspection of all pages and mathematical notation remains open.
+- The exact PDF is committed and mirrored from Zenodo record 25110158.
+- The release-candidate LaTeX source is recovered and included; the archived build log identifies it as the input that produced a byte-identical PDF.
+- Full visual inspection is recorded in the build audit; independent mathematical and translation review remain open.
 
 The PDF's creation timestamp predates the latest repository wording cleanup. Regenerate it from the corrected canonical Markdown before treating it as the release artifact. Earlier references to a 43-page PDF and missing title/author metadata are stale and are superseded by this inspection.
 
@@ -52,10 +53,10 @@ The PDF's creation timestamp predates the latest repository wording cleanup. Reg
 - [x] Correct the preliminary-review link in Issue #1; it now points to the canonical Markdown file.
 - [x] Validate all relative Markdown links in the current text files; no broken links remain.
 - [x] Mirror the exact published Zenodo PDF without modification; SHA-256 and MD5 match the Zenodo file manifest.
-- [ ] Obtain and verify the original `.tex` source. It is not included in the Zenodo record and was not found in the inspected repositories or workstations; do not reconstruct it and label it original.
+- [x] Recover the original release-candidate LaTeX source from the NEC-027 build workspace; verify its SHA-256 and byte identity with the archived build input path. See PUBLICATIONS/NEC-027/SOURCE_PROVENANCE_RECONCILIATION.md.
 - [ ] Complete the remaining source-relationship and attribution review of the Part 07 comparison table. Third-party material remains excluded from the repository license.
 
-**Release decision:** The current-tree and reachable-history blockers have been addressed. The repository remains private pending completion of the exact-source package and the project owner’s visibility decision. The PDF mirror is byte-identical to Zenodo. The original `.tex` source remains a publication-package blocker.
+**Release decision:** The exact PDF and its recovered release-candidate LaTeX source are included. The PDF is byte-identical to Zenodo. The archived checksum manifest contains a different TeX hash; the discrepancy is disclosed and reconciled in PUBLICATIONS/NEC-027/SOURCE_PROVENANCE_RECONCILIATION.md. The preliminary package is labelled for external review. The unresolved scientific, translation, and attribution review obligations remain open.
 
 ## Historical-object limitation
 
