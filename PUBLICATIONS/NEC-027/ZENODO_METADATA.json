@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "title": "NEC-027 — Inevitability Semantics",
+    "upload_type": "publication",
+    "publication_type": "preprint",
+    "description": "Presents a formal semantics of inevitability over admissible finite and infinite histories of transition systems. The paper distinguishes immediate-transition necessity from outcome inevitability; defines inevitability over all maximal histories, including finite terminal histories; treats history-dependent outcomes and their representation by target sets; studies finite-witness and prefix-topological criteria; separates structural inevitability from probability-one claims; and states finite criteria and encoding-completeness obligations. Sections 9–10 are presented as an open formalization and coverage contract, not as a completed definition of the Constraint Field. It has not undergone independent mathematical peer review or independent translation review, and must not be cited as a peer-reviewed or mathematically certified result. Preliminary English working edition 0.1.3 assembled from fourteen translation parts based on the Russian source version 0.3.80 (Git blob 7f514897a4630f2b4c203a0dc1fbe8c2d9246117).",
+    "creators": [
+      {
+        "name": "ISAMUXAMEDOV ILYOSJON IRKINOVICH"
+      }
+    ],
+    "version": "0.1.3",
+    "language": "eng",
+    "license": "CC-BY-NC-4.0",
+    "access_right": "open",
+    "keywords": [
+      "inevitability",
+      "transition systems",
+      "maximal histories",
+      "formal semantics",
+      "reachability",
+      "computability",
+      "mathematical logic",
+      "model-relative reasoning"
+    ]
+  }
+}
