@@ -26,7 +26,8 @@ If NEC-027 depends on an unpublished result outside the approved scope, the depe
 
 ## Working artifacts
 
-- NEC-027_PRELIMINARY_REVIEW.md — assembled preliminary review document, version 0.1.3 (canonical editable source; the supplied 41-page PDF is not committed and must be regenerated from the final Markdown before a PDF release).
+- NEC-027_PRELIMINARY_REVIEW.md — canonical editable English review text, edition 0.1.3.
+- NEC-027_PRELIMINARY_REVIEW_v0.1.3_LATEX.pdf — exact 41-page PDF mirrored from Zenodo record [10.5281/zenodo.25110158](https://doi.org/10.5281/zenodo.25110158); SHA-256 `7a2bb80ac762bf03f3ac26424e2e016c48e960d6e6b0ffa0eeffcdfe2dd2568d`; do not regenerate or modify this file.
 - REVIEWER_GUIDE.md — instructions for independent reviewers.
 - LICENSE_STATUS.md — current licensing status and owner decision.
 - TRANSLATION_PART_01.md — Sections 1–2.
@@ -63,7 +64,7 @@ The historical source numbering jumped from Theorem 3.5.25 to Theorem 3.5.27. Th
 
 ## Release gate
 
-The preliminary working translation is intended for external scrutiny before independent review is complete. The previously supplied PDF is 41 pages; its title and author metadata are present, it is unencrypted, and it is not tagged. Text extraction reaches the final review-status section and references. It predates the final wording cleanup, is not committed to this repository, and must be regenerated from the final Markdown before any PDF release. Full visual inspection remains required. Repository visibility remains an owner-controlled decision and must not be changed until the updated current-tree and historical-disclosure checks are complete. Final scientific publication remains subject to the gates in ../../RELEASE_READINESS.md.
+The preliminary working translation is intended for external scrutiny before independent review is complete. The PDF is the exact binary published in Zenodo record 25110158 (version 0.1.3). Its SHA-256 is `7a2bb80ac762bf03f3ac26424e2e016c48e960d6e6b0ffa0eeffcdfe2dd2568d`; its MD5 is `c6c3ccb38a95a370ea34320ceaaece66`; its size is 242,692 bytes and it has 41 pages. The file was downloaded from the published Zenodo record and verified against the locally supplied copy. No PDF content or metadata was changed. The exact `.tex` source was not present in the Zenodo file manifest or the inspected repositories and must be supplied from its original source before it can be included. Repository visibility remains an owner-controlled decision and must not be changed until the updated current-tree and historical-disclosure checks are complete. Final scientific publication remains subject to the gates in ../../RELEASE_READINESS.md.
 
 ## What this dossier is not
 

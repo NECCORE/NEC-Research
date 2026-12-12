@@ -51,10 +51,11 @@ The PDF's creation timestamp predates the latest repository wording cleanup. Reg
 - [x] Replace the accumulated reachable commit history with a new parentless root containing only the reviewed current publication tree; verify one branch (`main`), no tags, and one reachable commit.
 - [x] Correct the preliminary-review link in Issue #1; it now points to the canonical Markdown file.
 - [x] Validate all relative Markdown links in the current text files; no broken links remain.
-- [ ] If a PDF is to be included, regenerate it from the final Markdown and complete page-by-page visual inspection before release. The Markdown remains the canonical repository publication.
+- [x] Mirror the exact published Zenodo PDF without modification; SHA-256 and MD5 match the Zenodo file manifest.
+- [ ] Obtain and verify the original `.tex` source. It is not included in the Zenodo record and was not found in the inspected repositories or workstations; do not reconstruct it and label it original.
 - [ ] Complete the remaining source-relationship and attribution review of the Part 07 comparison table. Third-party material remains excluded from the repository license.
 
-**Release decision:** The current-tree and reachable-history blockers have been addressed. The repository remains private pending the project owner’s explicit visibility decision. The open PDF and Part 07 review items do not require completion of independent peer review before preliminary scrutiny, but must remain transparently documented.
+**Release decision:** The current-tree and reachable-history blockers have been addressed. The repository remains private pending completion of the exact-source package and the project owner’s visibility decision. The PDF mirror is byte-identical to Zenodo. The original `.tex` source remains a publication-package blocker.
 
 ## Historical-object limitation
 
