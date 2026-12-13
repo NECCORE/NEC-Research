@@ -12,6 +12,7 @@ Original materials in this repository for which the licensor holds the necessary
 
 - [NEC-027 preliminary review](PUBLICATIONS/NEC-027/NEC-027_PRELIMINARY_REVIEW.md)
 - [Independent reviewer guide](REVIEWER_GUIDE.md)
+- [Review submission and tracking protocol](REVIEW_TRACKING_PROTOCOL.md)
 - [Publication dossier](PUBLICATIONS/NEC-027/README.md)
 - [Mathematical review ledger](PUBLICATIONS/NEC-027/MATHEMATICAL_REVIEW.md)
 - [Publication scope](SCOPE.md)
